@@ -1,77 +1,71 @@
 {
- "version": "202612072204",
+ "version": "202612082203",
  "files": {
   "geoip.dat": {
    "sha256": "00e3003d790c8e28cc5a177d296226dc0f630c296382abd00e6222064ecdc5a0",
    "size": 16752043,
-   "url": "full/202612072204/geoip.dat",
+   "url": "full/202612082203/geoip.dat",
    "patches": [
     {
      "from": "9dc8e7de8db8300ce27b606f4a30632265713d2f33bcc568c0d2c44c825c8687",
-     "url": "patches/202611302204-202612072204.geoip.dat.bsdiff",
+     "url": "patches/202612012205-202612082203.geoip.dat.bsdiff",
      "sha256": "8d5d1e9522f2ce675d300673921c3bb860f49420dbb23d133742abe42e6b7c9c",
      "size": 105706
     },
     {
      "from": "9dc8e7de8db8300ce27b606f4a30632265713d2f33bcc568c0d2c44c825c8687",
-     "url": "patches/202612012205-202612072204.geoip.dat.bsdiff",
-     "sha256": "8d5d1e9522f2ce675d300673921c3bb860f49420dbb23d133742abe42e6b7c9c",
-     "size": 105706
-    },
-    {
-     "from": "9dc8e7de8db8300ce27b606f4a30632265713d2f33bcc568c0d2c44c825c8687",
-     "url": "patches/202612022205-202612072204.geoip.dat.bsdiff",
+     "url": "patches/202612022205-202612082203.geoip.dat.bsdiff",
      "sha256": "8d5d1e9522f2ce675d300673921c3bb860f49420dbb23d133742abe42e6b7c9c",
      "size": 105706
     }
    ]
   },
   "geosite.dat": {
-   "sha256": "a663d9d784d01d49cf4fdd1bde073fa84f4fb831696fe098c04eda88ef886784",
-   "size": 11729098,
-   "url": "full/202612072204/geosite.dat",
+   "sha256": "7f441a0edfc9cf126049973176781ca34ca545658dc7b937d6663bbb155e11e9",
+   "size": 11707151,
+   "url": "full/202612082203/geosite.dat",
    "patches": [
     {
-     "from": "a7e6e8ff119ac19cc364cb1709083a9f821f5582992f83eee57a011278d61364",
-     "url": "patches/202611302204-202612072204.geosite.dat.bsdiff",
-     "sha256": "078dfd9085327b6c36e96e91017685134d1346c92b19846b1932e69ffb6c8f13",
-     "size": 418948
-    },
-    {
      "from": "080c7d6bc0244218f978c0cf9f09f170f583ef4929c1b5a35b771b18255e20be",
-     "url": "patches/202612012205-202612072204.geosite.dat.bsdiff",
-     "sha256": "7469b97b206c32e88823b9117a6c811b5da212c1a084369277942ba246eb5d99",
-     "size": 404814
+     "url": "patches/202612012205-202612082203.geosite.dat.bsdiff",
+     "sha256": "4f6b46974f21da51fa42fe7a1054458ea62cbe3881d7aca596a84a370d551563",
+     "size": 432175
     },
     {
      "from": "5f7d7a179ada8f17ffb77f9189665a8a54aad39d46ec5e9fafd75b62a3e0c680",
-     "url": "patches/202612022205-202612072204.geosite.dat.bsdiff",
-     "sha256": "aebc56ccd9f7a3a2545a60d06aae69647121b765fcc67142e75ecf5993e80f7b",
-     "size": 393228
+     "url": "patches/202612022205-202612082203.geosite.dat.bsdiff",
+     "sha256": "b50be319461239803b909c85ac533bd07ca720f2ec33086070c602ebf22387a6",
+     "size": 420691
     },
     {
      "from": "588e797a3ea26dabfe6f3795a06c53568746297a89528534b53214f7b89bfece",
-     "url": "patches/202612032204-202612072204.geosite.dat.bsdiff",
-     "sha256": "cdeae90d54f765dfbbb0ee0b73c0a6632ff73c57b339b41883e9c85650c8a5bb",
-     "size": 387393
+     "url": "patches/202612032204-202612082203.geosite.dat.bsdiff",
+     "sha256": "e3280bd9d617fa50dbbda504cc910e653173baea879a88ea1b68d39c7bc073ff",
+     "size": 416294
     },
     {
      "from": "e65ccf5bca015565328595689aff7ccd88ab86e34b34048a9e62df21e80c99b4",
-     "url": "patches/202612042204-202612072204.geosite.dat.bsdiff",
-     "sha256": "1f82a88137ab4a04034a9773cf4c790e5f333de0d9ab44370673f5a7aef9814e",
-     "size": 370917
+     "url": "patches/202612042204-202612082203.geosite.dat.bsdiff",
+     "sha256": "553ea580dadad293c7593fd3029d4516f773cb95a8c7fff9a628b6d45a224695",
+     "size": 399821
     },
     {
      "from": "e4be235ddc3c87ba8dae362a54dc0c2e6e95ed219387d7563b8140c33f6e1b21",
-     "url": "patches/202612052203-202612072204.geosite.dat.bsdiff",
-     "sha256": "cc86d8214f47d2eb17a48c413572814cf0bbaa6d478ebabe59eb892baaa14ffc",
-     "size": 337150
+     "url": "patches/202612052203-202612082203.geosite.dat.bsdiff",
+     "sha256": "c1a484bad14e5fe0f2cae0250f5f86e486b1a530a795fca7e2a76b0f43867161",
+     "size": 376582
     },
     {
      "from": "74b9bfa22098c8a248e20870cf7f2a720d30e6fb778a93a9dfeb57ddd2b2c450",
-     "url": "patches/202612062204-202612072204.geosite.dat.bsdiff",
-     "sha256": "f2e587d264bcb94fc6195e06142b1d72c92a9c5d97c934c7e50096fff26423aa",
-     "size": 308774
+     "url": "patches/202612062204-202612082203.geosite.dat.bsdiff",
+     "sha256": "fc06025c7ba80f8e8a5a98a633c5df785e2c6f2364afd10bfa39a274f778f7bc",
+     "size": 351544
+    },
+    {
+     "from": "a663d9d784d01d49cf4fdd1bde073fa84f4fb831696fe098c04eda88ef886784",
+     "url": "patches/202612072204-202612082203.geosite.dat.bsdiff",
+     "sha256": "2f6c96620d45c5afbc61b67a45c3b40e20f37a01885d6396110270c504682980",
+     "size": 321482
     }
    ]
   }
